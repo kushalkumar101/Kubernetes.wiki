@@ -14,14 +14,16 @@ In the RBAC API, a role contains rules that represent a set of permissions. Perm
 First A Kubernetes cluster with enough access to create namespaces and service accounts.
 
 **Now if you want to configure namespace level access you need to follow below steps:**
-* [Create service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#create-service-account)
-* [Configure role with specific access](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#role-)
-* [Bind role with service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#rolebinding-)
+* [Create service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#create-service-account)
+* [Configure role with specific access](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#role-)
+* [Bind role with service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#rolebinding-)
+* [Create kubectl config file](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#update-kube-config-file)
 
 **Else if you want to configure cluster level access, then need to configure listed things**
-* [Create service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#create-service-account)
-* [Configure cluster role ](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#clusterrole-)
-* [Configure cluster role binding](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#clusterrolebinding-)
+* [Create service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#create-service-account)
+* [Configure cluster role ](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#clusterrole-)
+* [Configure cluster role binding](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#clusterrolebinding-)
+* [Create kubectl config file](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster#update-kube-config-file)
 
 # Create-Service-account
 
