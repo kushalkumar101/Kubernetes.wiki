@@ -13,7 +13,6 @@ In the RBAC API, a role contains rules that represent a set of permissions. Perm
 
 First A Kubernetes cluster with enough access to create namespaces and service accounts.
 
-[Create Service account](#Create-Service-account)
 
 # Create-Service-account
 
@@ -27,7 +26,9 @@ metadata:
   namespace: <NAMESPACE_NAME>
 ```
 
-**Role:-** A Role can only be used to grant access to resources within a single namespace.
+# Role:-
+
+A Role can only be used to grant access to resources within a single namespace.
 Role in the a namespace that can be used to grant read access to pods.
 
 ```
@@ -42,7 +43,8 @@ rules:
   verbs: ["get", "watch", "list"]
 ```
 
-**RoleBinding:-** A role binding grants the permissions defined in a role to a user or set of users. It holds a list of subjects (users, groups, or service accounts), and a reference to the role being granted. Permissions can be granted within a namespace with a RoleBinding, or cluster-wide with a ClusterRoleBinding.
+# RoleBinding:- 
+A role binding grants the permissions defined in a role to a user or set of users. It holds a list of subjects (users, groups, or service accounts), and a reference to the role being granted. Permissions can be granted within a namespace with a RoleBinding, or cluster-wide with a ClusterRoleBinding.
 
 A RoleBinding may reference a Role in the same namespace. The following RoleBinding grants the “pod-reader” role to the user within the namespace. This allows that user to read pods in the granted namespace.
 
@@ -64,18 +66,8 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
 ```
 
-
-We’re going to create the user (service account), a role, and attach that role to that user.
-
-```
-apiVersion: v1
-kind: ServiceAccount
-metadata:
-  name: <SERVICE_ACCOUNT_NAME>
-  namespace: <NAMESPACE_NAME>
-```
-
-**ClusterRole:-** A ClusterRole can be used to grant the same permissions as a Role, but because they are cluster-scoped.
+# ClusterRole:- 
+A ClusterRole can be used to grant the same permissions as a Role, but because they are cluster-scoped.
 ClusterRole in the a cluster  that can be used to grant access to deployments in whole cluster and limit access to other resources.
 
 ```
@@ -92,7 +84,8 @@ rules:
     verbs: ["delete"]
 ```
 
-**ClusterRoleBinding:-**  A ClusterRoleBinding may be used to grant permission at the cluster level and in all namespaces.
+# ClusterRoleBinding:-  
+A ClusterRoleBinding may be used to grant permission at the cluster level and in all namespaces.
 The following example allow get, list access on deployments in all namespaces and delete access on pods in all namespaces.
 
 ```
@@ -110,7 +103,7 @@ subjects:
     namespace: <NAMESPACE_NAME>
 ```
 
-- **Update kube-config file**
+# Update kube-config file
 
 The first thing we need to do now is to get the name of the service account’s secret. Run the following command and copy the name of the secret.
 
