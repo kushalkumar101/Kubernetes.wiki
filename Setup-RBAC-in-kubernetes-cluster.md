@@ -15,7 +15,7 @@ First A Kubernetes cluster with enough access to create namespaces and service a
 
 [Create Service account](#Create-Service-account)
 
-**Create-Service-account**
+# Create-Service-account
 
 We’re going to create the user (service account), a role, and attach that role to that user.
 
