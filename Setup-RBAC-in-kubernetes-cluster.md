@@ -13,6 +13,13 @@ In the RBAC API, a role contains rules that represent a set of permissions. Perm
 
 First A Kubernetes cluster with enough access to create namespaces and service accounts.
 
+**Now if you want to configure namespace level access you need to follow below steps:**
+* [Create service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#create-service-account)
+* [Configure role with specific access](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#role-)
+* [Bind role with service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#rolebinding-)
+
+**Else if you want to configure cluster level access, then need to configure listed things**
+* [Create service account](https://github.com/kushalkumar101/Kubernetes/wiki/Setup-RBAC-in-kubernetes-cluster/_edit#create-service-account)
 
 # Create-Service-account
 
